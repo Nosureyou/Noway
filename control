@@ -1,0 +1,11 @@
+Package: com.keyboardpaste
+Name: 键盘快捷粘贴
+Version: 5.2.0
+Architecture: iphoneos-arm
+Description: 键盘弹出时在键盘空白区注入粘贴按钮，点击把剪贴板文本插入当前输入框。
+Maintainer: KeyboardPaste
+Author: KeyboardPaste
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://github.com/KeyboardPaste/repo/icon/keyboardpaste.png
+Sileodepiction: https://github.com/KeyboardPaste/repo/sileodepiction/keyboardpaste/js.json
